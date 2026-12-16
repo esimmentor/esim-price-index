@@ -1,0 +1,12 @@
+{
+  "upload_type": "dataset",
+  "title": "Global Travel eSIM Price Index",
+  "description": "Monthly median prices of travel eSIM data plans in 221 destinations, built by eSIM Mentor from 19,753 plans by 11 providers, in four usage baskets (1 GB/7 days, 3 GB/7 days, 10 GB/30 days, unlimited/7 days). Live index and methodology: <a href=\"https://esimmentor.com/esim-price-index/\">esimmentor.com/esim-price-index</a>.",
+  "creators": [{"name": "eSIM Mentor"}],
+  "license": "cc-by-4.0",
+  "keywords": ["eSIM", "travel", "mobile data", "roaming", "prices", "telecommunications"],
+  "related_identifiers": [
+    {"identifier": "https://esimmentor.com/esim-price-index/", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "https://esimmentor.com/esim-price-index/methodology/", "relation": "isDocumentedBy", "scheme": "url"}
+  ]
+}

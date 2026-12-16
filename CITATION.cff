@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it and link to https://esimmentor.com/esim-price-index/"
+type: dataset
+title: "Global Travel eSIM Price Index"
+version: "2026-12"
+date-released: "2026-12-13"
+authors:
+  - name: "eSIM Mentor"
+    website: "https://esimmentor.com"
+license: CC-BY-4.0
+url: "https://esimmentor.com/esim-price-index/"
+keywords: [esim, travel, mobile data, roaming, prices, telecom, open data]
+abstract: "Monthly median prices of travel eSIM data plans in 221 destinations, from 19,753 plans by 11 providers, in four usage baskets."

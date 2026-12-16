@@ -1,0 +1,8 @@
+{
+  "title": "Global Travel eSIM Price Index",
+  "subtitle": "Median travel eSIM data prices in 221 destinations, monthly",
+  "id": "OWNER/global-travel-esim-price-index",
+  "licenses": [{"name": "CC-BY-4.0"}],
+  "keywords": ["travel", "telecommunications", "pricing"],
+  "description": "See README.md. Source and live index: https://esimmentor.com/esim-price-index/"
+}
