@@ -1,5 +1,7 @@
 # Global Travel eSIM Price Index (open data)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25296695.svg)](https://doi.org/10.5281/zenodo.25296695)
+
 Monthly median prices of travel eSIM data plans in **221 destinations**, built by
 [eSIM Mentor](https://esimmentor.com/esim-price-index/) from 19,753 plans by 11 eSIM providers.
 
@@ -54,7 +56,7 @@ Prices are list prices in USD before coupons. Empty cells mean fewer than 5 prov
 
 ## How to cite
 
-> eSIM Mentor (2026). *Global Travel eSIM Price Index, December 2026* [Data set]. https://esimmentor.com/esim-price-index/
+> eSIM Mentor (2026). *Global Travel eSIM Price Index, December 2026* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25296695 — live index: https://esimmentor.com/esim-price-index/
 
 Please link to https://esimmentor.com/esim-price-index/ when you use the data in an article, chart or study.
 

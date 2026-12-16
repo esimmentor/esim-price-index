@@ -7,6 +7,7 @@ date-released: "2026-12-13"
 authors:
   - name: "eSIM Mentor"
     website: "https://esimmentor.com"
+doi: "10.5281/zenodo.25296695"
 license: CC-BY-4.0
 url: "https://esimmentor.com/esim-price-index/"
 keywords: [esim, travel, mobile data, roaming, prices, telecom, open data]
